@@ -17,25 +17,23 @@ class Solution {
                 j--;
             }
 
-            // Step 3: Swap both elements
-            swap(nums, i, j);
+            // Swap
+            int temp = nums[i];
+            nums[i] = nums[j];
+            nums[j] = temp;
         }
 
-        // Step 4: Reverse the remaining elements
-        reverse(nums, i + 1, n - 1);
-    }
+        // Step 3: Reverse the remaining elements
+        int left = i + 1;
+        int right = n - 1;
 
-    private void swap(int[] nums, int i, int j) {
-        int temp = nums[i];
-        nums[i] = nums[j];
-        nums[j] = temp;
-    }
+        while (left < right) {
+            int temp = nums[left];
+            nums[left] = nums[right];
+            nums[right] = temp;
 
-    private void reverse(int[] nums, int start, int end) {
-        while (start < end) {
-            swap(nums, start, end);
-            start++;
-            end--;
+            left++;
+            right--;
         }
     }
 }
