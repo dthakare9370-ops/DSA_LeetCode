@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0079-word-search) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/1021-remove-outermost-parentheses) |
 ## Quicksort
 |  |
@@ -316,5 +319,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
