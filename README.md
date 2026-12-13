@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0039-combination-sum](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0049-group-anagrams) |
@@ -320,5 +321,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0039-combination-sum) |
 | [0079-word-search](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
