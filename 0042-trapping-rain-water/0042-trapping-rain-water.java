@@ -17,9 +17,10 @@ class Solution {
 
         int sum = 0;
         for(int i=0;i<n;i++){
-            int min = Math.min(left[i],right[i]);
-            sum = sum + (min - height[i]);
+            int minValue = Math.min(left[i],right[i]);
+            sum = sum + (minValue - height[i]);
         }
+
         return sum;
     }
 }
