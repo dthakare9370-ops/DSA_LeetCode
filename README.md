@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0303-range-sum-query-immutable](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Heap (Priority Queue)
 |  |
@@ -338,4 +340,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0039-combination-sum) |
 | [0079-word-search](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0079-word-search) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/dthakare9370-ops/DSA_LeetCode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
