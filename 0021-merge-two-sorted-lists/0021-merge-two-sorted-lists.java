@@ -10,9 +10,8 @@
  */
 class Solution {
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
-        
-        ListNode head = new ListNode(0);
-        ListNode temp = head;
+        ListNode head1 = new ListNode(0);
+        ListNode temp = head1;
 
         while(list1 != null && list2 != null){
             if(list1.val < list2.val){
@@ -33,6 +32,6 @@ class Solution {
             temp.next = list2;
         }
 
-        return head.next;
+        return head1.next;
     }
 }
