@@ -9,21 +9,8 @@
  * }
  */
 class Solution {
-    public ListNode findMid(ListNode head){
-        ListNode slow = head;
-        ListNode fast = head.next;
-
-        while(fast != null && fast.next != null){
-            slow = slow.next;
-            fast = fast.next.next;
-        }
-
-        return slow;
-    }
-    public boolean isPalindrome(ListNode head) {
-        ListNode mid = findMid(head);
-
-        ListNode curr = mid.next;
+    public ListNode reverse(ListNode head){
+        ListNode curr = head;
         ListNode prev = null;
 
         while(curr != null){
@@ -32,18 +19,34 @@ class Solution {
             prev = curr;
             curr = next;
         }
+        return prev;
+    }
+
+    public boolean isPalindrome(ListNode head) {
+        if(head == null || head.next == null){
+            return true;
+        }
+
+        ListNode slow = head;
+        ListNode fast = head;
+
+        while(fast.next!=null && fast.next.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+
+        ListNode second = reverse(slow.next);
+        slow.next = null;
 
         ListNode first = head;
-        ListNode second = prev;
-
-        while(first != null && second != null){
+        while(first!=null && second!=null){
             if(first.val != second.val){
                 return false;
             }
-
             first = first.next;
             second = second.next;
         }
+        
         return true;
     }
 }
