@@ -12,25 +12,25 @@ class Solution {
     public ListNode reverse(ListNode head){
         ListNode curr = head;
         ListNode prev = null;
+
         while(curr != null){
             ListNode next = curr.next;
             curr.next = prev;
             prev = curr;
             curr = next;
         }
+
         return prev;
     }
 
     public void reorderList(ListNode head) {
-
-        if(head == null || head.next == null){
+        if(head==null && head.next == null){
             return;
         }
-        
+
         ListNode slow = head;
         ListNode fast = head;
-
-        while(fast != null && fast.next != null){
+        while(fast.next!=null && fast.next.next!=null){
             slow = slow.next;
             fast = fast.next.next;
         }
@@ -39,7 +39,8 @@ class Solution {
         slow.next = null;
 
         ListNode first = head;
-        while(second != null){
+
+        while(second!=null){
             ListNode p1 = first.next;
             ListNode p2 = second.next;
 
