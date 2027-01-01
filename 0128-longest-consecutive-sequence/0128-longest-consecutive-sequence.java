@@ -1,24 +1,27 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
-        HashSet<Integer> set = new HashSet<>();
-
-        for(int val : nums){
-            set.add(val);
+        Set<Integer> set = new HashSet<>();
+        for (int num : nums) {
+            set.add(num);
         }
-        
-        int maxLength = 0;
-        for(int num : set){
-            if(!set.contains(num-1)){
-                int current = num;
+
+        int max = 0;
+
+        // Your loop goes INSIDE the method
+        for (int num : set) {
+            if (!set.contains(num - 1)) {
+                int currentNum = num;
                 int count = 1;
 
-                while(set.contains(current + count)){
+                while (set.contains(currentNum + 1)) {
                     count++;
+                    currentNum++;
                 }
 
-                maxLength = Math.max(maxLength,count);
+                max = Math.max(max, count);
             }
         }
-        return maxLength;
+
+        return max;
     }
 }
